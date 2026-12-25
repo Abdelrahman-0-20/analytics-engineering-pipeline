@@ -1,4 +1,16 @@
+<div align="center">
+
 # Trip Analytics Engineering Pipeline
+
+**Data & AI Engineer | Energy systems, LLM tooling, sports analytics**
+
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square) ![DuckDB](https://img.shields.io/badge/DuckDB-yellow?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-passing-green?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square)
+
+[Portfolio](https://portfolio-website-red-one-18.vercel.app) • [GitHub](https://github.com/Abdelrahman-0-20) • Cairo, Egypt
+
+</div>
+
+---
 
 [![ETL pipeline](https://github.com/Abdelrahman-0-20/analytics-engineering-pipeline/actions/workflows/pipeline.yml/badge.svg)](https://github.com/Abdelrahman-0-20/analytics-engineering-pipeline/actions/workflows/pipeline.yml)
 
@@ -80,3 +92,13 @@ duplicates** — verified by tests.
 - dbt for the transformation layer
 - H3/zone spatial analysis with GeoPandas
 - Alerting when a quality gate fails (email/Slack webhook)
+
+---
+
+<div align="center">
+
+**About the author:** Abdelrahman Shaban — Data & AI Engineer | Energy systems, LLM tooling, sports analytics
+
+[Portfolio](https://portfolio-website-red-one-18.vercel.app) • [GitHub](https://github.com/Abdelrahman-0-20) • Cairo, Egypt
+
+</div>
